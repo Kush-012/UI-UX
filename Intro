@@ -78,3 +78,29 @@ UI & UX design improves user satisfaction, reduces confusion, saves time, and en
 UI = Visual design and interface elements
 
 UX = Overall experience and usability
+
+
+
+
+Low FI>  with lines and boxes
+Mid FI> with text and placeholders
+High FI> static visual design with color and images
+Protyping> interactive design before testing
+
+10 Heuristics principle:
+
+Consistency and Standards
+Error Prevention
+Aesthetic and Minimalist Design
+Visibility of System Status
+
+1: Visibility of System Status
+2: Match Between the System and the Real World
+3: User Control and Freedom
+4: Consistency and Standards
+5: Error Prevention
+6: Recognition Rather than Recall
+7: Flexibility and Efficiency of Use
+8: Aesthetic and Minimalist Design
+9: Help Users Recognize, Diagnose, and Recover from Errors
+10: Help and Documentation
